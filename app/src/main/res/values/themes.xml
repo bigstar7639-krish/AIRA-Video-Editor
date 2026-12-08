@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.AIRA" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#000000</item>
+        <item name="android:windowSplashScreenBackground">#000000</item>
+    </style>
+    <style name="Theme.AIRA.Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">#FFFFFF</item>
+    </style>
+</resources>
