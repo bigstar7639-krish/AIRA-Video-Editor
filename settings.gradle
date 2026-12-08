@@ -1,0 +1,2 @@
+rootProject.name = 'AIRA Video Editor'
+include ':app'
