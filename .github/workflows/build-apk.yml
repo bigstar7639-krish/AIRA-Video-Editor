@@ -13,9 +13,9 @@ jobs:
         with:
           java-version: '17'
           distribution: 'temurin'
+      - uses: gradle/actions/setup-gradle@v3
       - name: Build Debug APK
-        run: |
-          if [ -f gradlew ]; then ./gradlew assembleDebug; else echo 'Add gradlew via Android Studio'; exit 1; fi
+        run: gradle assembleDebug
       - uses: actions/upload-artifact@v4
         with:
           name: AIRA-Video-Editor-APK
